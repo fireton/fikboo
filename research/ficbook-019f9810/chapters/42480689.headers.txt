@@ -1,0 +1,18 @@
+HTTP/2 200 
+date: Tue, 13 Oct 2026 18:37:00 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+cache-control: max-age=0, must-revalidate, private
+expires: Tue, 13 Oct 2026 18:37:00 GMT
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+cf-cache-status: DYNAMIC
+vary: accept-encoding
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-content-type-options: nosniff
+content-encoding: gzip
+cf-ray: a4a073ff1dd1186c-KIV
+alt-svc: h3=":443"; ma=86400
+server-timing: cfReqDur;dur=111.112
+cf-team: 31d826d36b0000c19563893400000001
+

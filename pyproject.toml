@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fikboo"
+version = "0.4.0"
+description = "Download Ficbook books into portable RAW JSON, FB2, ODT and EPUB"
+requires-python = ">=3.12"
+dependencies = ["lxml>=5,<7"]
+
+[project.scripts]
+fikboo = "fikboo.cli:main"
+fikboo-easy = "fikboo.easy:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+fikboo = ["schemas/*.xsd", "schemas/*.rng", "schemas/*.md"]
